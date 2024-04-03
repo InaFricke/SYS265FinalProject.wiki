@@ -83,6 +83,28 @@ Search Domain: iea.local
 5. 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/4a2283d3-c154-44ab-af85-c3a67d07ce6b)
 
+```
+useradd __
+
+passwd __
+
+usermod -aG wheel ___
+
+groups ___
+
+```
+
+```
+ebourne-adm
+
+lmckay-adm
+
+apasek-adm
+
+ifricke-adm
+
+```
+
 ### DHCP
 
 1.  `sudo yum install dhcp`
