@@ -9,7 +9,7 @@
 **Configuring IP Addresses**
 
 For WAN:
-* Type _2_
+* Type _2_ in the "Enter an option" field.
 * Type _1_ to configure the WAN interface.
 * Type _n_ to not configure the WAN interface via DHCP.
 * Enter _10.0.17.100_ for the IPv4 address.
