@@ -22,7 +22,7 @@ hostnamectl
 
 ### dhcp12-iea prep
 
-1. nmtu
+1. Nmtui
 
 2. 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/9c6d0eb3-f06e-4839-9c6a-214b706f058b)
@@ -30,7 +30,7 @@ hostnamectl
 3. 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/f4acd8ea-15c3-4a7d-abc1-fc4a8f50e303)
 
-4. restart
+4. Restart
 
 5. 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/4a2283d3-c154-44ab-af85-c3a67d07ce6b)
