@@ -33,7 +33,29 @@ Search Domain: iea.local
 5. 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/ec7237ea-c1ce-448f-8055-aa083c1bdaa2)
 
-### dhcp12-iea prep
+
+```
+useradd __
+
+passwd __
+
+usermod -aG wheel ___
+
+groups ___
+
+```
+
+```
+ebourne-adm
+
+lmckay-adm
+
+apasek-adm
+
+ifricke-adm
+
+```
+### dhcp2-iea prep
 
 1. Nmtui
 
@@ -43,7 +65,7 @@ Search Domain: iea.local
 ```
 Manual
 
-Addresses: 172.16.1.10/24
+Addresses: 172.16.1.11/24
 
 Gateway: 172.16.1.2
 
