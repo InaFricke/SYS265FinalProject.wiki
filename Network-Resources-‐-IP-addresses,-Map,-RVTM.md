@@ -2,7 +2,7 @@ IP Address Table
 
 | Hostname | IP address |
 | --- | --- |
-| fw1-iea | WAN - 10.0.17.X LAN - 172.16.2 |
+| fw1-iea | WAN - 10.0.17.X LAN - 172.16.1.2 |
 | docker-iea | 172.16.1.5 |
 | dhcp1-iea | 172.16.1.10 |
 | dhcp2-iea | 172.16.1.11 |
