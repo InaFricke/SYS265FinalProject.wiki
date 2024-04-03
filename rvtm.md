@@ -20,7 +20,7 @@ IP Address Table
 ### Network Map
 
 Link to network map (updated as we go):
-https://www.canva.com/design/DAGBXixV7Kg/4MEt3gRTaeSN5-Zhe88yMw/view?utm_content=DAGBXixV7Kg&utm_campaign=designshare&utm_medium=link&utm_source=editor
+[[Network Map (Public view)|https://www.canva.com/design/DAGBXixV7Kg/4MEt3gRTaeSN5-Zhe88yMw/view?utm_content=DAGBXixV7Kg&utm_campaign=designshare&utm_medium=link&utm_source=editor]]
 
 ## RVTM Table for SYS-265 Final
 
