@@ -1,0 +1,40 @@
+# Configuring DHCP
+
+### dhcp1-iea prep
+
+1. Check cable is to LAN
+
+2. Change hostname
+
+```
+hostnamectl set-hostname 
+
+hostnamectl
+```
+3. Restart
+
+4. nmtui
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/77d04502-9518-4d03-ad96-75337dd840b5)
+
+5. 
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/ec7237ea-c1ce-448f-8055-aa083c1bdaa2)
+
+### dhcp12-iea prep
+
+1. nmtu
+
+2. 
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/9c6d0eb3-f06e-4839-9c6a-214b706f058b)
+
+3. 
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/f4acd8ea-15c3-4a7d-abc1-fc4a8f50e303)
+
+4. restart
+
+5. 
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/4a2283d3-c154-44ab-af85-c3a67d07ce6b)
+
+### DHCP
+
+1.  `sudo yum install dhcp`
