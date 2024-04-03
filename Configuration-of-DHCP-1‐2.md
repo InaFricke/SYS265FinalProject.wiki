@@ -17,6 +17,19 @@ hostnamectl
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/77d04502-9518-4d03-ad96-75337dd840b5)
 
+```
+Manual
+
+Addresses: 172.16.1.10/24
+
+Gateway: 172.16.1.2
+
+DNS: 172.16.1.12
+     172.16.1.13
+
+Search Domain: iea.local
+
+```
 5. 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/ec7237ea-c1ce-448f-8055-aa083c1bdaa2)
 
@@ -27,6 +40,19 @@ hostnamectl
 2. 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/9c6d0eb3-f06e-4839-9c6a-214b706f058b)
 
+```
+Manual
+
+Addresses: 172.16.1.10/24
+
+Gateway: 172.16.1.2
+
+DNS: 172.16.1.12
+     172.16.1.13
+
+Search Domain: iea.local
+
+```
 3. 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/f4acd8ea-15c3-4a7d-abc1-fc4a8f50e303)
 
