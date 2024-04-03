@@ -1,4 +1,23 @@
-RVTM Table for SYS-265 Final (IN PROGRESS DONT JUDGE)
+IP Address Table
+
+| Hostname | IP address |
+| --- | --- |
+| fw1-iea | WAN - 10.0.17.X LAN - 172.16.2 |
+| docker-iea | 172.16.1.5 |
+| dhcp1-iea | 172.16.1.10 |
+| dhcp2-iea | 172.16.1.11 |
+| mgmt2-iea | ? |
+| dc1-iea | 172.16.1.12 |
+| dc2-iea | 172.16.1.13 |
+| mgmt1-iea | 172.16.1.14 |
+| mgmt2-iea | ? |
+| wks1-iea | 172.16.1.101 |
+| wks2-iea | 172.16.1.102 |
+| dfs1-iea | ? |
+| dfs2-iea | ? |
+| util-iea | 172.16.1.15 |
+
+## RVTM Table for SYS-265 Final
 
 | Requirement  | Description | Test |
 | --- | --- | --- |
