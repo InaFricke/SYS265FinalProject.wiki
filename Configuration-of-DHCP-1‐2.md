@@ -120,25 +120,11 @@ Configure the Primary DHCP Server:
 Edit the DHCP server configuration file, typically located at /etc/dhcp/dhcpd.conf, to configure the DHCP server settings, including subnet, IP range, DNS servers, etc. For example:
 
 
-`subnet 192.168.1.0 netmask 255.255.255.0 {`
-    `range 192.168.1.100 192.168.1.200;`
-    `option routers 192.168.1.1;`
-    `option domain-name-servers 8.8.8.8, 8.8.4.4;`
-`}`
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/2fdc499a-82e3-4226-8533-3d85d33360ce)
 
 Also, add failover configuration to this file:
 
-`failover peer "dhcp-failover" {`
-    `primary;`
-    `address <primary server IP>;`
-    `port 647;`
-    `peer address <secondary server IP>;`
-    `peer port 647;`
-    `max-response-delay 30;`
-    `max-unacked-updates 10;`
-    `mclt 1800;`
-    `split 128;`
-`}`
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/6bc371f8-0277-4e68-9cc6-bf8f475e1fb6)
 
 Configure the Secondary DHCP Server:
 Follow the same steps as for the primary server to configure DHCP but ensure the failover peer block is configured to designate this server as secondary.
