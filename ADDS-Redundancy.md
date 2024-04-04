@@ -28,4 +28,5 @@ Replace <YourDomainName> with your desired domain name.
 Promote the Second Server to a Domain Controller:
 
 On the second server, promote it to a domain controller. This time, you'll join it to the existing domain.
+
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/a004bba1-d871-495f-9c49-539a47887a23)
