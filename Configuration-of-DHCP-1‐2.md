@@ -114,7 +114,14 @@ ifricke-adm
 Ensure that the DHCP package is installed on both CentOS servers:
 
 
-`sudo yum install dhcp`
+1. `sudo yum install dhcp`
+
+2. ` vi /etc/dhcp/dhcpd.conf `
+<img width="341" alt="image" src="https://github.com/InaFricke/SYS265FinalProject/assets/112408740/f247f916-c73c-4d83-b8ba-8dce7b3071c8">
+
+3. ` wq`
+
+4. 
 
 Configure the Primary DHCP Server:
 Edit the DHCP server configuration file, typically located at /etc/dhcp/dhcpd.conf, to configure the DHCP server settings, including subnet, IP range, DNS servers, etc. For example:
