@@ -31,4 +31,4 @@ For LAN:
 
 The finished interface configurations should look like the following:
 
-![fw interfaces](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/7fd71b2d-8c52-4b8d-80da-4b89d8a1f128)
+![fw configurations](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/565f59b9-2921-413a-9796-c4d5d8d8098e)
