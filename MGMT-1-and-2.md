@@ -4,4 +4,4 @@ Started by setting up the hostname and network information for MGMT1 as indicate
 
 Notes: Had to turn on the firewall rules to allow pinging, which we used to test connectivity
 
-Next I joined mgmt1 to the domain
+Next I joined mgmt1 to the domain, then I was able to find and start managing DC1 from there
