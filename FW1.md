@@ -1,4 +1,4 @@
-#Assigning Interfaces#
+#Assigning Interfaces
 
 1. Type _1_ in the "Enter an option" field.
 2. Type _n_ to not set up VLANs.
