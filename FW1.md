@@ -13,7 +13,7 @@ For WAN:
 * Type _1_ to configure the WAN interface.
 * Type _n_ to not configure the WAN interface via DHCP.
 * Enter _10.0.17.100_ for the IPv4 address.
-* Enter _24_ for the subnet mask.
+* Enter _16_ for the subnet mask.
 * Enter _10.0.17.2_ for the upstream gateway address.
 * Type _n_ to not configure DHCP6.
 * Press ENTER to skip configuration of the WAN IPv6 address.
