@@ -2,7 +2,7 @@
 
 The first process for configuring the firewall is to assign the interfaces. When the firewall has been booted, the network interfaces and a menu directory will be displayed with numbers that correspond to specific settings to be configured for the firewall.
 
-* In the "Enter an option" field below the menu directory, type in the number ```1``` to access the settings to assign interfaces.
+* In the **Enter an option** field below the menu directory, type in the number ```1``` to access the settings to assign interfaces.
 * The user will be asked whether or not they would like to set up VLANs. For the purposes of this project, type ```n``` for **No**.
 * When prompted to assign the WAN interface, type ```em0```.
 * When prompted to assign the LAN interface, type ```em1```.
@@ -15,16 +15,18 @@ After the interfaces are assigned, the menu directory will be visible again and 
 
 # Configuring IP Addresses
 
-For WAN:
-* Type _2_ in the "Enter an option" field.
-* Type _1_ to configure the WAN interface.
-* Type _n_ to not configure the WAN interface via DHCP.
-* Enter _10.0.17.100_ for the IPv4 address.
-* Enter _16_ for the subnet mask.
-* Enter _10.0.17.2_ for the upstream gateway address.
-* Type _n_ to not configure DHCP6.
-* Press ENTER to skip configuration of the WAN IPv6 address.
-* Type _n_ to not revert to HTTP.
+The next process is to set up the network configurations for the WAN and LAN interfaces which will be used to establish connectivity.
+
+* Back at the **Enter an option** field, type in the number ```2``` to access the settings for setting the IP addresses of interfaces.
+* Type ```1``` to configure the WAN interface.
+* When asked to configure the WAN interface via DHCP, type ```n``` for **No**.
+* Enter the IPv4 address desired for the WAN interface. In the case of this project, the IPv4 address was set as **10.0.17.100**.
+* Enter the subnet mask desired for the WAN interface. In the case of this project, the subnet mask was set as **16**.
+* Enter the upstream gateway address desired for the WAN interface. In the case of this project, the upstream gateway address was set as **10.0.17.2**.
+* When asked to edit the interface configurations via DHCP6, type ```n``` for **No**.
+* Press the **ENTER** key to skip configuration of the WAN IPv6 address.
+* When asked to revert to HTTP, type ```n``` for **No**.
+* Finish editing the configurations.
 
 For LAN:
 * Type _2_ in the "Enter an option" field.
