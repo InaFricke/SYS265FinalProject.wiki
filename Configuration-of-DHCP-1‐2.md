@@ -137,9 +137,27 @@ firewall-cmd --list-all
 
 ### dhcp2
 
+1. `sudo yum install dhcp`
+
+2. ` vi /etc/dhcp/dhcpd.conf `
+
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/53cb4d4f-0cf0-4393-87de-db849b4eeea7)
 
+3. ` wq`
 
+4. enable to boot `systemctl enable dhcpd`
+
+5. 
+
+```
+
+firewall-cmd --add-service=dhcp --permanent
+
+firewall-cmd --reload
+
+firewall-cmd --list-all
+
+```
 
 
 
