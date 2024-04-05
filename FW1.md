@@ -29,6 +29,8 @@ For LAN:
 * Type _n_ to not configure the DHCP server.
 * Type _n_ to not revert to HTTP.
 
+```test code```
+
 The finished interface configurations should look like the following:
 
 ![fw configurations](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/565f59b9-2921-413a-9796-c4d5d8d8098e)
