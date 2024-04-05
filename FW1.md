@@ -28,16 +28,18 @@ The next process is to set up the network configurations for the WAN and LAN int
 * When asked to revert to HTTP, type ```n``` for **No**.
 * Finish editing the configurations.
 
-For LAN:
-* Type _2_ in the "Enter an option" field.
-* Type _2_ to configure the LAN interface.
-* Enter _172.16.1.2_ for the IPv4 address.
-* Enter _24_ for the subnet mask.
-* Press ENTER to not configure an upstream gateway address.
-* Press ENTER to not configure an IPv6 address.
-* Type _n_ to not configure the DHCP server.
-* Type _n_ to not revert to HTTP.
+Next, the LAN interface will be configured.
 
-The finished interface configurations should look like the following:
+* Type in the number ```2``` in the **Enter an option** field.
+* Type ```2``` to configure the LAN interface.
+* Enter the IPv4 address desired for the LAN interface. In the case of this project, the IPv4 address was set as **172.16.1.2**.
+* Enter the subnet mask desired for the LAN interface. In the case of this project, the subnet mask was set as **24**.
+* Press the **ENTER** key to not configure an upstream gateway address.
+* Press the **ENTER** key to not configure an IPv6 address.
+* When asked to configure the DHCP server, type ```n``` for **No**.
+* When asked to revert to HTTP, type ```n``` for **No**.
+* Finish editing the configurations.
+
+Once the user has returned to the menu directory, the finished interface configurations should be established in a manner similar to the following:
 
 ![fw configurations](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/565f59b9-2921-413a-9796-c4d5d8d8098e)
