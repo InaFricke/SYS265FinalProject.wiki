@@ -32,7 +32,7 @@ Check `ipconfig /all`
 
 3. 
 ```
-ipconfig/relase
+ipconfig/release
 
 ipconfig/renew
 
