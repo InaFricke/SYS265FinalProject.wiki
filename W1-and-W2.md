@@ -41,3 +41,25 @@ ipconfig /all
 ```
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/da864f34-6f2e-42eb-826f-55d087bb9d93)
+
+
+***
+
+### Testing redundancy
+
+1. `ipconfig/relase`
+
+2. disconnect dhcp1 from lan
+
+3.
+
+ ```
+ipconfig/renew
+
+ipconfig /all
+
+```
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/c82ec1a5-9df8-44e9-87c8-65abc8e42225)
+
+4. connects to dhcp2
