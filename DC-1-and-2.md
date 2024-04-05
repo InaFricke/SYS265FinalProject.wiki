@@ -10,4 +10,4 @@ Do the same initial setup with DC2 that you did with DC1, but as part of the ini
  - `Install-WindowsFeature AD-Domain-Services`
 
 I then had to add dc2 to the domain as a domain controller. To do this, I ran the following powershell command:
- - `Install-ADDSDomainController -InstallDns -Credential (Get-Credential A\Administrator) -DomainName iea.local`
+ - `Install-ADDSDomainController -InstallDns -Credential (Get-Credential) -DomainName iea.local`
