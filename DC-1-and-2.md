@@ -8,3 +8,6 @@ To start log into DC1 and use sconfig to configure it's hostname and IP informat
 
 Do the same initial setup with DC2 that you did with DC1, but as part of the initial setup only add the AD Domain Services with this commend, do not install the ADDSForest:
  - `Install-WindowsFeature AD-Domain-Services`
+
+I then had to add dc2 to the domain as a domain controller. To do this, I ran the following powershell command:
+ - `Install-ADDSDomainController -InstallDns -Credential (Get-Credential A\Administrator) -DomainName iea.local`
