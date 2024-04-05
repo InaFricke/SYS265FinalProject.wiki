@@ -134,8 +134,19 @@ firewall-cmd --reload
 firewall-cmd --list-all
 
 ```
+
+### dhcp2
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/53cb4d4f-0cf0-4393-87de-db849b4eeea7)
+
+
+
+
+
 Configure the Primary DHCP Server:
 Edit the DHCP server configuration file, typically located at /etc/dhcp/dhcpd.conf, to configure the DHCP server settings, including subnet, IP range, DNS servers, etc. For example:
+
+
 
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/2fdc499a-82e3-4226-8533-3d85d33360ce)
