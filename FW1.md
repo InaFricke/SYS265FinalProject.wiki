@@ -43,3 +43,7 @@ Next, the LAN interface will be configured.
 Once the user has returned to the menu directory, the finished interface configurations should be established in a manner similar to the following:
 
 ![fw configurations](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/565f59b9-2921-413a-9796-c4d5d8d8098e)
+
+Further, the user can verify that network connectivity has been established successfully by opening the shell and running the ```ping``` command; say to ```ping``` the local server.
+
+![fw pinging](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/e91d4511-a4c9-4894-9bc9-b995c97a3b06)
