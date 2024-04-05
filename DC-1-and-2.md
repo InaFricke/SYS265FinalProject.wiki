@@ -22,6 +22,13 @@ After adding DC2 to the domain, I was able to add it in the server manager to be
 
 And clicking the "promote this server to a domain controller" button from there. Then I set it to replicate DC1 in the setup of the domain controller.
 
-## Testing
+## Testing Domain Controller Redundancy
 
-To test this I simply 
+To test this I simply disconnected the first Domain Controller (DC1) from the network in VSphere, like so:
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/87cbcb97-677e-4225-b54a-5827fd9f0a75)
+
+Then I went to W2 and logged in as a domain user. Below you will see workstation 2, logged in as my domain admin, with a failed ping to dc1 (to show that it is unreachable) and a successful ping to dc2 (to show that this is now controlling the domain)
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/b41d02fe-9d5f-4fe2-98a2-6553f3998445)
+
