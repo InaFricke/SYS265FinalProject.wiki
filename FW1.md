@@ -6,7 +6,7 @@
 4. Type _em1_ to assign it as the LAN interface.
 5. Type _y_ when prompted to proceed.
 
-**Configuring IP Addresses**
+# Configuring IP Addresses
 
 For WAN:
 * Type _2_ in the "Enter an option" field.
