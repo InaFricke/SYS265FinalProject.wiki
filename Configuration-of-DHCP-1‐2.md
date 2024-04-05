@@ -119,11 +119,21 @@ Ensure that the DHCP package is installed on both CentOS servers:
 2. ` vi /etc/dhcp/dhcpd.conf `
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/65be65dd-b011-46b9-90a2-48e73459c468)
 
-
 3. ` wq`
 
-4. 
+4. enable to boot `systemctl enable dhcpd`
 
+5. 
+
+```
+
+firewall-cmd --add-service=dhcp --permanent
+
+firewall-cmd --reload
+
+firewall-cmd --list-all
+
+```
 Configure the Primary DHCP Server:
 Edit the DHCP server configuration file, typically located at /etc/dhcp/dhcpd.conf, to configure the DHCP server settings, including subnet, IP range, DNS servers, etc. For example:
 
