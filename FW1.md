@@ -1,4 +1,4 @@
-**Assigning Interfaces**
+#Assigning Interfaces#
 
 1. Type _1_ in the "Enter an option" field.
 2. Type _n_ to not set up VLANs.
@@ -28,8 +28,6 @@ For LAN:
 * Press ENTER to not configure an IPv6 address.
 * Type _n_ to not configure the DHCP server.
 * Type _n_ to not revert to HTTP.
-
-```test code```
 
 The finished interface configurations should look like the following:
 
