@@ -13,12 +13,6 @@ After the interfaces are assigned, the menu directory will be visible again and 
 ![fw assign](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/3916c867-b56f-4d3c-bb17-3621e736a039)
 
 
-1. Type _1_ in the "Enter an option" field.
-2. Type _n_ to not set up VLANs.
-3. Type _em0_ to assign it as the WAN interface.
-4. Type _em1_ to assign it as the LAN interface.
-5. Type _y_ when prompted to proceed.
-
 # Configuring IP Addresses
 
 For WAN:
