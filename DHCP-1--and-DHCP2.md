@@ -161,17 +161,6 @@ firewall-cmd --list-all
 
 
 
-Configure the Primary DHCP Server:
-Edit the DHCP server configuration file, typically located at /etc/dhcp/dhcpd.conf, to configure the DHCP server settings, including subnet, IP range, DNS servers, etc. For example:
 
 
 
-
-![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/2fdc499a-82e3-4226-8533-3d85d33360ce)
-
-Also, add failover configuration to this file:
-
-![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/6bc371f8-0277-4e68-9cc6-bf8f475e1fb6)
-
-Configure the Secondary DHCP Server:
-Follow the same steps as for the primary server to configure DHCP but ensure the failover peer block is configured to designate this server as secondary.
