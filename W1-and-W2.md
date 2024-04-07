@@ -64,6 +64,10 @@ ipconfig /all
 
 4. connects to dhcp2
 
+
+***
+
+
 ### Connectivity testing
 
 Ran a trace route to champlain.edu to prove that connectivity through the firewall to outside sources works
