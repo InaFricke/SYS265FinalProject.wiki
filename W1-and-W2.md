@@ -51,6 +51,9 @@ ipconfig /all
 
 2. Disconnect dhcp1-iea from LAN
 
+<img width="424" alt="image" src="https://github.com/InaFricke/SYS265FinalProject/assets/112408740/c0c84e6c-a7f8-4d98-91e7-f98857e7a36f">
+
+
 3.  On w1-iea 
 
  ```
