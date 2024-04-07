@@ -118,7 +118,7 @@ Ensure that the DHCP package is installed on both CentOS servers:
 
 2. ` vi /etc/dhcp/dhcpd.conf `
 
-<img width="213" alt="image" src="https://github.com/InaFricke/SYS265FinalProject/assets/112408740/149d1404-ed92-4f82-b6b1-3c8ebe01f058">
+<img width="225" alt="image" src="https://github.com/InaFricke/SYS265FinalProject/assets/112408740/6bdb41a7-f2d7-4118-85eb-9d1ec78ea97e">
 
 3. ` wq`
 
