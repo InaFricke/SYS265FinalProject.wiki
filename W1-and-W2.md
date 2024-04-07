@@ -47,11 +47,14 @@ ipconfig /all
 
 ### Testing redundancy
 
-1. `ipconfig/relase`
+1. On w1-iea `ipconfig/relase`
 
-2. disconnect dhcp1 from lan
+2. disconnect dhcp1-iea from LAN
 
-3.
+<img width="628" alt="image" src="https://github.com/InaFricke/SYS265FinalProject/assets/112408740/984cba9d-c18b-4fa8-9520-e4231db45030">
+
+
+3.  On w1-iea 
 
  ```
 ipconfig/renew
@@ -62,4 +65,4 @@ ipconfig /all
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/c82ec1a5-9df8-44e9-87c8-65abc8e42225)
 
-4. connects to dhcp2
+4.  w1-iea now is using a IP address provided by dhcp2-iea
