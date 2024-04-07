@@ -6,7 +6,9 @@ To begin, I had to log in to each of the workstations and configure their IP inf
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/85cee628-d033-4e9c-add9-1506fc96332e)
 
+After making these configurations, I had to edit the firewall rules to enable the inbound rules for Firewall and Printing Sharing (ICMPv4 and ICMPv6).
 
+![icmp rule](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/b40300a5-876c-4852-abd9-26fb2ed0577c)
 
 ***
 
