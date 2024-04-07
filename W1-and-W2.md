@@ -47,14 +47,11 @@ ipconfig /all
 
 ### Testing redundancy
 
-1. On w1-iea `ipconfig/relase`
+1. `ipconfig/relase`
 
-2. disconnect dhcp1-iea from LAN
+2. disconnect dhcp1 from lan
 
-<img width="628" alt="image" src="https://github.com/InaFricke/SYS265FinalProject/assets/112408740/984cba9d-c18b-4fa8-9520-e4231db45030">
-
-
-3.  On w1-iea 
+3.
 
  ```
 ipconfig/renew
@@ -65,4 +62,20 @@ ipconfig /all
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/c82ec1a5-9df8-44e9-87c8-65abc8e42225)
 
-4.  w1-iea now is using a IP address provided by dhcp2-iea
+4. connects to dhcp2
+
+### Connectivity testing
+
+Ran a trace route to champlain.edu to prove that connectivity through the firewall to outside sources works
+
+Workstation 1
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/b6c49e6a-19d9-4e80-bc0b-5d3d68638de2)
+
+Workstation 2
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/c491b4f4-3bfb-4e77-a58c-97c69e598b76)
+
+MGMT1
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/fe5a31ff-1040-40fa-9d9c-a0b33525b318)
