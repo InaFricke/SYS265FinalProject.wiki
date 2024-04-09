@@ -36,8 +36,6 @@
 
 ```sudo usermod aG sudo ifricke-adm```
 
-```groups ifricke-adm to check if it worked```
-
 <img width="168" alt="image" src="https://github.com/InaFricke/SYS265FinalProject/assets/112408740/1c7d8dd2-a333-4bcd-8c99-37106516edbb">
 
 
