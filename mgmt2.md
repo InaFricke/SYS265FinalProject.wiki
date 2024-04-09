@@ -50,6 +50,30 @@
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/923d3f8c-951e-4e2e-b561-48c14315b9a7)
 
+### Check that it is domain joined
+
+1. ssh from w1-iea into mgmt2-iea using ifricke-adm
+
+<img width="526" alt="image" src="https://github.com/InaFricke/SYS265FinalProject/assets/112408740/ff2182f3-1496-4533-a1d8-8bc3bf219a33">
+
+2. Successful
+
+### Dissable root login
+
+1. `sudo nano  /etc/ssh/sshd_config`
+
+change from
+
+<img width="149" alt="image" src="https://github.com/InaFricke/SYS265FinalProject/assets/112408740/1fce723b-9dfc-484f-a1a7-9f94c58db01b">
+
+to
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/3b3c9e53-4ba3-4911-9c0d-a52641730ab3)
+
+
+
+
+
 
 
 
