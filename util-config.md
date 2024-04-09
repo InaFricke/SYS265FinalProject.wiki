@@ -21,6 +21,4 @@
 
 ## Testing Connection: 
 
-### Testing connection:
-
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/cabed429-5e22-4cd1-bbca-c1a6f6306a41)
