@@ -38,6 +38,22 @@
 
 <img width="168" alt="image" src="https://github.com/InaFricke/SYS265FinalProject/assets/112408740/1c7d8dd2-a333-4bcd-8c99-37106516edbb">
 
+### DNS Records
+
+1. In DNS manager add A record and check the box to update PTR record along with box to allow others to update there records
+
+<img width="285" alt="image" src="https://github.com/InaFricke/SYS265FinalProject/assets/112408740/aad3fcf5-1452-4533-b54b-f25dee522dc1">
+
+2. Automatically updated dc2-iea's records
+
+3. Test ping by name on w1-iea (successful)
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/923d3f8c-951e-4e2e-b561-48c14315b9a7)
+
+
+
+
+
 
 
 
