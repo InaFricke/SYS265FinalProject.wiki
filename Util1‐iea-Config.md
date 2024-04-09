@@ -22,7 +22,7 @@ _1 password is shared for all users_
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/581046c0-c2ab-4841-8a6e-380f4c3bbbda)
 
 _A user was created and given admin privileges for each team member._
-
+***
 ## Networking: 
 
 ### Nmtui:
