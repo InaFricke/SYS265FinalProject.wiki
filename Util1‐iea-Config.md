@@ -33,9 +33,7 @@ _note: Automatic is selected for IPv4, but static settings are in place as a fai
 ### DHCP Generated IP:
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/9eeef161-63a2-4968-a412-18dc5cee61dd)
-
 ***
-
 ## Joining the domain: 
 
 ### Install the required packages: 
@@ -44,7 +42,7 @@ _note: Automatic is selected for IPv4, but static settings are in place as a fai
 ### Execute:
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/3cd0c061-33e5-4d62-a9ea-1ce19efad79a)
-
+***
 ## Testing Connection: 
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/cabed429-5e22-4cd1-bbca-c1a6f6306a41)
