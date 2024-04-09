@@ -1,6 +1,6 @@
 # Basic Setup: 
 
-## Users: 
+## Local Users: 
 
 ### Usernames: 
 * lmckay-util-admin
@@ -26,8 +26,13 @@ _A user was created and given admin privileges for each team member._
 ## Networking: 
 
 ### Nmtui:
-![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/8f9296c5-3a95-41b4-8600-a2e3667c4c92)
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/aa9b584f-4690-48a9-ab25-cda4bcfa7b47)
 
+_note: Automatic is selected for IPv4, but static settings are in place as a failsafe._
+
+### Automatic DHCP IP:
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/9eeef161-63a2-4968-a412-18dc5cee61dd)
 
 ## Joining the domain: 
 
