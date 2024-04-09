@@ -30,7 +30,7 @@ _A user was created and given admin privileges for each team member._
 
 _note: Automatic is selected for IPv4, but static settings are in place as a failsafe._
 
-### Automatic DHCP IP:
+### DHCP Generated IP:
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/9eeef161-63a2-4968-a412-18dc5cee61dd)
 
