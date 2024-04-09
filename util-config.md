@@ -9,3 +9,4 @@ Networking:
 
 
 Joining the domain:
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/3cd0c061-33e5-4d62-a9ea-1ce19efad79a)
