@@ -101,7 +101,7 @@ Sucsessfull!
 ### Test domain join
 
 
-1. `realm list to test`
+1. `realm list` to test
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/e216dd9e-c2d6-485d-a935-1075d8fc14d3)
 
@@ -127,7 +127,7 @@ https://www.youtube.com/watch?v=-4tFpUiEONo
 
 `realm -v join iea.local`
 
-### Received this error (solved by performing the steps above)
+### Received this error (solved by performing the "clean" steps above)
 
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/dc5d2735-39a1-4b5e-bd79-592c339e42b7)
