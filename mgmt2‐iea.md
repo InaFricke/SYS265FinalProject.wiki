@@ -76,7 +76,7 @@ to
 
 `sudo apt update`
 
-`sudo apt list --upgradeable'
+`sudo apt list --upgradeable`
 
 
 ## Attempt 2
@@ -110,6 +110,8 @@ Sucsessfull!
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/45a2acb3-e127-4dbd-9b7b-9fc9387aad76)
 
 3. On mgmt2 I was able to log in using my domain admin account.
+
+ifricke-adm@iea.local (@iea.local must be entered every time on Linux machines)
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/0622b9ec-1bcf-498a-a4e7-88aefcbde9bc)
 
