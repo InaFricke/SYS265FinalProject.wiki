@@ -1,4 +1,4 @@
-# Set Up
+# Initial Set Up
 
 1. Connect to LAN
 
@@ -50,13 +50,6 @@
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/923d3f8c-951e-4e2e-b561-48c14315b9a7)
 
-### Check that it is domain joined
-
-1. ssh from w1-iea into mgmt2-iea using ifricke-adm
-
-<img width="526" alt="image" src="https://github.com/InaFricke/SYS265FinalProject/assets/112408740/ff2182f3-1496-4533-a1d8-8bc3bf219a33">
-
-2. Successful
 
 ### Dissable root login
 
@@ -71,22 +64,11 @@ to
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/3b3c9e53-4ba3-4911-9c0d-a52641730ab3)
 
 
-
 ***
 
-### Not necessary
+# Domain Join 
 
-`sudo apt install dnf`
-
-`realm -v discover iea.local`
-
-`realm -v join iea.local`
-
-### Error
-
-![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/dc5d2735-39a1-4b5e-bd79-592c339e42b7)
-
-## Clean and retry
+## Clean 
 
 `sudo apt-get list-upgrade`
 
@@ -97,39 +79,58 @@ to
 `sudo apt list --upgradeable'
 
 
-***
+## Attempt 2
 
-`sudo apt install -y sssd-tools realmd adcli`
+1. `sudo apt install -y sssd-tools realmd adcli`
 
 Looks good everything was already installed.
 
-`sudo realm -v discover iea.local`
+
+2. `sudo realm -v discover iea.local`
 
 It showed up as a domain, and was not connected.
 
-`sudo realm -v join iea.local`
+
+3. `sudo realm -v join iea.local`
 
 Sucsessfull!
 
-`realm list to test`
+
+***
+
+### Test domain join
+
+
+1. `realm list to test`
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/e216dd9e-c2d6-485d-a935-1075d8fc14d3)
 
-In mgmt1, mgmt2 shows up as a computer
+2. In mgmt1, mgmt2 shows up as a computer
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/45a2acb3-e127-4dbd-9b7b-9fc9387aad76)
 
-On mgmt2 I was able to login using my domain admin account.
+3. On mgmt2 I was able to log in using my domain admin account.
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/0622b9ec-1bcf-498a-a4e7-88aefcbde9bc)
 
-Helpful video:
+
+**Helpful video**:
 
 https://www.youtube.com/watch?v=-4tFpUiEONo
 
 
+### Did not work/ weren't nessicairy
+
+`sudo apt install dnf`
+
+`realm -v discover iea.local`
+
+`realm -v join iea.local`
+
+### Received this error (solved by performing the steps above)
 
 
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/dc5d2735-39a1-4b5e-bd79-592c339e42b7)
 
 
 
