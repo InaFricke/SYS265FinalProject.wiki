@@ -72,6 +72,18 @@ to
 
 
 
+***
+
+
+`sudo apt install dnf`
+
+`realm -v discover iea.local`
+
+`realm -v join iea.local`
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/dc5d2735-39a1-4b5e-bd79-592c339e42b7)
+
+`sudo apt-get dist-upgrade`
 
 
 
