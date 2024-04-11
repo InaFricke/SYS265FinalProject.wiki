@@ -119,6 +119,9 @@ In mgmt1, mgmt2 shows up as a computer
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/45a2acb3-e127-4dbd-9b7b-9fc9387aad76)
 
+On mgmt2 I was able to login using my domain admin account.
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/0622b9ec-1bcf-498a-a4e7-88aefcbde9bc)
 
 Helpful video:
 
