@@ -74,6 +74,7 @@ to
 
 ***
 
+### Not necessary
 
 `sudo apt install dnf`
 
@@ -81,9 +82,44 @@ to
 
 `realm -v join iea.local`
 
+### Error
+
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/dc5d2735-39a1-4b5e-bd79-592c339e42b7)
 
-`sudo apt-get dist-upgrade`
+## Clean and retry
+
+`sudo apt-get list-upgrade`
+
+`sudo apt clean`
+
+`sudo apt update`
+
+`sudo apt list --upgradeable'
+
+
+***
+
+`sudo apt install -y sssd-tools realmd adcli`
+
+Looks good everything was already installed.
+
+`sudo realm -v discover iea.local`
+
+It showed up as a domain, and was not connected.
+
+`sudo realm -v join iea.local`
+
+Sucsessfull!
+
+`realm list to test`
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/e216dd9e-c2d6-485d-a935-1075d8fc14d3)
+
+Helpful video:
+
+https://www.youtube.com/watch?v=-4tFpUiEONo
+
+
 
 
 
