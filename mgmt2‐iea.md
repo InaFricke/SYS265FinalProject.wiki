@@ -115,6 +115,11 @@ Sucsessfull!
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/e216dd9e-c2d6-485d-a935-1075d8fc14d3)
 
+In mgmt1, mgmt2 shows up as a computer
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/45a2acb3-e127-4dbd-9b7b-9fc9387aad76)
+
+
 Helpful video:
 
 https://www.youtube.com/watch?v=-4tFpUiEONo
