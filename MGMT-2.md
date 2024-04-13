@@ -147,3 +147,9 @@ To install Ansible, the following command needed to be performed as a local admi
 The successful installation of Ansible can be verified by running the ```ansible --version``` command.
 
 ![mgmt2 ansible version](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/1e05e91f-a176-4f3b-8afa-07e199b0c07c)
+
+***
+
+# Creation of RSA Keys
+
+After installing Ansible, 
