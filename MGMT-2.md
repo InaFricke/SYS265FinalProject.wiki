@@ -135,3 +135,9 @@ https://www.youtube.com/watch?v=-4tFpUiEONo
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/dc5d2735-39a1-4b5e-bd79-592c339e42b7)
 
 
+# Ansible Installation
+
+To install Ansible, the following command needed to be performed as a local administrator: ```sudo apt install ansible sshpass python3-paramiko```
+
+The successful installation of Ansible can be verified by running the ```ansible --version``` command.
+
