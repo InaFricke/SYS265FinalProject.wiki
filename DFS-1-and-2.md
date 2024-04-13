@@ -6,7 +6,7 @@ I used `sconfig` to set up the IP information and addresses with the information
 
 I also set up the default gateway and the dns servers the same as everything else in the domain. Then I added both to the domain (also using sconfig) with my domain admin credentials, and after a few restarts everything was happy and I was able to ping via hostname.
 
-[image]
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/5db9806c-c11d-41ac-bd6a-1f3010d4d807)
 
 I was also able to add both DFS servers to be managed by MGMT1
 
