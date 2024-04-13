@@ -2,7 +2,7 @@
 
 I used `sconfig` to set up the IP information and addresses with the information seen in the Network Table
  - DFS1-IEA - 172.16.1.17
- - DFS-IEA - 172.16.1.18
+ - DFS2-IEA - 172.16.1.18
 
 I also set up the default gateway and the dns servers the same as everything else in the domain. Then I added both to the domain (also using sconfig) with my domain admin credentials, and after a few restarts everything was happy and I was able to ping via hostname.
 
