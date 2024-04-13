@@ -32,3 +32,15 @@ Then I went to W2 and logged in as a domain user. Below you will see workstation
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/b41d02fe-9d5f-4fe2-98a2-6553f3998445)
 
+## Setting Up OpenSSH
+
+I had to set up OpenSSH on both DCs so they can be managed by MGMT2. To do this I did the following on both domain controllers
+ - Change the command line to powershell with `powershell`
+ - Run `Add-WindowsCapability -Online -Name OpenSSH.Server~~~~0.0.1.0`
+ - `Start-Service sshd`
+ - `Set-Service -Name sshd -StartupType 'Automatic'`
+
+Set Powershell to be the Default Shell for SSH
+ - `Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true
+New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value`
+ - `"C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`
