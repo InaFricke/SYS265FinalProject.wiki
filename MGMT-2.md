@@ -38,6 +38,10 @@
 
 <img width="168" alt="image" src="https://github.com/InaFricke/SYS265FinalProject/assets/112408740/1c7d8dd2-a333-4bcd-8c99-37106516edbb">
 
+
+* ifricke-adm (local adm)
+* localadm (local adm)
+
 ### DNS Records
 
 1. In DNS manager add A record and check the box to update PTR record along with box to allow others to update there records
