@@ -43,3 +43,7 @@ I had to set up OpenSSH on both DCs so they can be managed by MGMT2. To do this 
 Set Powershell to be the Default Shell for SSH
  - `Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`
  - `New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`
+
+This is what that will look like 
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/85f8a56a-60cb-40a6-9146-dde1c0b1d2ac)
+
