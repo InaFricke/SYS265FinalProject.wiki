@@ -6,6 +6,13 @@ I used `sconfig` to set up the IP information and addresses with the information
 
 I also set up the default gateway and the dns servers the same as everything else in the domain. Then I added both to the domain (also using sconfig) with my domain admin credentials, and after a few restarts everything was happy and I was able to ping via hostname.
 
+[image]
+
+I was also able to add both DFS servers to be managed by MGMT1
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/90384e4b-401e-458f-b577-b8a03eebd54a)
+
+
 ## OpenSSH
 
 I had to set up OpenSSH on both DFSs so they can be managed by MGMT2. To do this I did the following on both domain controllers
