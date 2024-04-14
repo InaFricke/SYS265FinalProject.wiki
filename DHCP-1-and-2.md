@@ -164,9 +164,17 @@ firewall-cmd --list-all
 
 ### Creation of **Deployer** User
 
-A user named **Deployer** was created to test SSH login and elevation to root without a password using RSA keys from MGMT2.
+A user named **Deployer** was created on both workstations to test SSH login and elevation to root without a password using RSA keys from MGMT2.
 
 ```
 useradd deployer
 passwd deployer
 ```
+
+Files named **passwordless_elevate** were then created in the **/etc/sudoers.d** directory on both workstations that would enable elevation to root without a password.
+
+![dhcp sudoers](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/7ee11871-d2f1-4e5d-9157-ddaf60b8dd28)
+
+After the RSA keys were copied over to both workstations, password-less elevation to root was verified through SSH on MGMT2.
+
+![rsa keygen 7](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/c05df6a7-7207-4027-9396-316b24478aff)
