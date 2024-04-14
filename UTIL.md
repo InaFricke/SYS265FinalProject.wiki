@@ -46,3 +46,20 @@ _note: Automatic is selected for IPv4, but static settings are in place as a fai
 ## Testing Connection: 
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/cabed429-5e22-4cd1-bbca-c1a6f6306a41)
+***
+## Creation of **Deployer** User:
+
+Similar to DHCP 1 and 2, a user named **Deployer** was created to test SSH login and elevation to root without a password using RSA keys from MGMT2.
+
+```
+useradd deployer
+passwd deployer
+```
+
+A file named **passwordless_elevate** was also created in the **/etc/sudoers.d** directory to enable elevation to root without a password.
+
+![util sudoers](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/090026c8-bcb0-4c6d-a3fa-a312e368e759)
+
+After the RSA keys were copied over, password-less elevation to root was verified through SSH on MGMT2.
+
+![rsa keygen 8](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/ab47d04e-d029-41db-a66e-0af4dc435774)
