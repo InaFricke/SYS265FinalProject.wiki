@@ -180,3 +180,8 @@ After installing Ansible, while logged into the **deployer** user, RSA keys were
 4. The public key was copied to the Linux and Ubuntu workstations.
 
 ![ssh copy mgmt2](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/282760c5-81c5-4b98-b58b-b900c17f8faf)
+
+By logging into MGMT2 through SSH on MGMT1, it was verified that the **deployer** users on the other workstations could be logged into and elevated to root without their passwords.
+
+![mgmt2 ssh 1](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/53b8028a-42a8-44bc-8a19-4e565521ae68)
+![mgmt2 ssh 2](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/a2d8a4e3-37aa-4208-9cf2-1af11850d9c5)
