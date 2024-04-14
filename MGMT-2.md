@@ -152,4 +152,17 @@ The successful installation of Ansible can be verified by running the ```ansible
 
 # Creation of RSA Keys
 
-After installing Ansible, 
+After installing Ansible, RSA keys were created that would allow users on the other Linux and Ubuntu workstations to be SSH into and elevate without a password.
+
+1. The key pair was generated with a passphrase.
+* * ```ssh-keygen -t ed25519 -C mgmt2-iea```
+2. The private key was added to the SSH agent.
+* * ```eval $(ssh-agent)```
+* * ```ssh-add ~/.ssh/id_ed25519```
+3. The lifetime of the key was set to 14400 seconds.
+* * ```ssh-add -t 14400```
+4. The public key was copied to the Linux and Ubuntu workstations.
+
+![rsa keygen 5](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/cb3d47cf-bca1-476c-9c08-7bad139e5800)
+![rsa keygen 6](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/367758cb-5242-4dd7-941b-04adeff2ad25)
+![rsa keygen 9](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/40f1a7e8-4646-4754-9ff0-305111ee4776)
