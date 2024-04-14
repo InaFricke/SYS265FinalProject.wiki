@@ -150,9 +150,9 @@ The successful installation of Ansible can be verified by running the ```ansible
 
 ***
 
-# Creation of **Deployer** User
+# Creation of **deployer** User
 
-Similar to DHCP1, DHCP2, Util, and Docker, a user named **Deployer** was created was created to test SSH login and elevation to root without a password using RSA keys from MGMT2. The following command inputs will create a user named **Deployer** as well as configure its password and home directory.
+Similar to DHCP1, DHCP2, Util, and Docker, a user named **deployer** was created was created to test SSH login and elevation to root without a password using RSA keys from MGMT2. The following command inputs will create a user named **deployer** as well as configure its password and home directory.
 
 ```
 sudo adduser deployer
