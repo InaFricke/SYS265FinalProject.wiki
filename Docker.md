@@ -26,4 +26,17 @@
 
 ![docker 4](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/84efff17-822e-41f2-b3e2-a39270dd1174)
 ***
-# 
+# Similar to DHCP1, DHCP2, and Util, a user named **Deployer** was created to test SSH login and elevation to root without a password using RSA keys from MGMT2.
+
+```
+useradd deployer
+passwd deployer
+```
+
+A file named **passwordless_elevate** was also created in the **/etc/sudoers.d** directory to enable elevation to root without a password.
+
+![docker 5](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/17dd76a6-e058-4325-aa69-fc3dcf1b7eab)
+
+After the RSA keys were copied over, password-less elevation to root was verified through SSH on MGMT2.
+
+![docker 6](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/2cb4ca8a-75ff-4498-86b9-3286143f6243)
