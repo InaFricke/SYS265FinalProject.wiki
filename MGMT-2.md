@@ -202,3 +202,5 @@ An Ansible playbook was created while logged into the **deployer** user on MGMT2
 * * ```ansible all -m ping -i inventory.txt```
 * * ```ansible all -a id -i inventory.txt```
 * * ```ansible all -a "systemctl status firewalld" -i inventory.txt```
+
+![mgmt2 playbook 2](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/5bea5627-ac09-420b-8b0f-ab74a948bf4a)
