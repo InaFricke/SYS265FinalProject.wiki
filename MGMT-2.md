@@ -185,3 +185,20 @@ By logging into MGMT2 through SSH on MGMT1, it was verified that the **deployer*
 
 ![mgmt2 ssh 1](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/53b8028a-42a8-44bc-8a19-4e565521ae68)
 ![mgmt2 ssh 2](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/a2d8a4e3-37aa-4208-9cf2-1af11850d9c5)
+
+***
+
+# Creation of Ansible Playbook
+
+An Ansible playbook was created while logged into the **deployer** user on MGMT2 to verify connectivity to the Linux and Ubuntu nodes.
+
+1. Create a directory called **ansible/roles**.
+2. Navigate to the new directory.
+3. Create a file called **inventory.txt** that includes the hostnames of the nodes and potentially groups them.
+
+![mgmt2 playbook 1](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/08e56af7-2836-45d3-a2f7-02bb9ee25f3d)
+
+4. Run a command on the playbook to test connectivity, such as:
+* * ```ansible all -m ping -i inventory.txt```
+* * ```ansible all -a id -i inventory.txt```
+* * ```ansible all -a "systemctl status firewalld" -i inventory.txt```
