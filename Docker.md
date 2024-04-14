@@ -38,14 +38,13 @@ In Server Manager on MGMT1, A and PTR records needed to be defined in the DNS Ma
 Similar to DHCP1, DHCP2, and Util, a user named **deployer** was created to test SSH login and elevation to root without a password using RSA keys from MGMT2.
 
 ```
-useradd deployer
-passwd deployer
+sudo adduser deployer
+New password: "user input"
+Retype new password: "user input"
+ENTER (5 times)
+Is the information correct? [Y/n]: y
 ```
 
 A file named **passwordless_elevate** was also created in the **/etc/sudoers.d** directory to enable elevation to root without a password.
 
 ![docker 5](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/17dd76a6-e058-4325-aa69-fc3dcf1b7eab)
-
-After the RSA keys were copied over, password-less elevation to root was verified through SSH on MGMT2.
-
-![docker 6](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/2cb4ca8a-75ff-4498-86b9-3286143f6243)
