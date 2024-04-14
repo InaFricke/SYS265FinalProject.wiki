@@ -26,6 +26,13 @@
 
 ![docker 4](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/84efff17-822e-41f2-b3e2-a39270dd1174)
 ***
+# DNS Records
+
+In Server Manager on MGMT1, A and PTR records needed to be defined in the DNS Manager. This was necessary for copying the public RSA key over from MGMT2 and being able to SSH into Docker from another workstation.
+
+![docker 7](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/7748c23e-a8b9-49b7-be6a-65ada02be4cb)
+![docker 8](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/dc2191b5-ff72-44e1-b2c9-9bde26873d01)
+***
 # Creation of **Deployer** User
 
 Similar to DHCP1, DHCP2, and Util, a user named **Deployer** was created to test SSH login and elevation to root without a password using RSA keys from MGMT2.
