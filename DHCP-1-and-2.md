@@ -162,9 +162,9 @@ firewall-cmd --list-all
 
 ***
 
-### Creation of **Deployer** User
+### Creation of **deployer** User
 
-A user named **Deployer** was created on both workstations to test SSH login and elevation to root without a password using RSA keys from MGMT2.
+A user named **deployer** was created on both workstations to test SSH login and elevation to root without a password using RSA keys from MGMT2.
 
 ```
 useradd deployer
