@@ -59,7 +59,3 @@ passwd deployer
 A file named **passwordless_elevate** was also created in the **/etc/sudoers.d** directory to enable elevation to root without a password.
 
 ![util sudoers](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/090026c8-bcb0-4c6d-a3fa-a312e368e759)
-
-After the RSA keys were copied over, password-less elevation to root was verified through SSH on MGMT2.
-
-![rsa keygen 8](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/ab47d04e-d029-41db-a66e-0af4dc435774)
