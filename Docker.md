@@ -1,4 +1,4 @@
-### Network Configuration
+# Network Configuration
 
 1. Edit the configuration file to include the appropriate IP address, firewall, domain, and DNS information.
 * * ```vi /etc/netplan/00-installer-config.yaml```
@@ -7,3 +7,5 @@
 
 2. Run the command ```sudo netplan try``` to test the IP address before changes are applied.
 3. Run the command ```sudo netplan apply``` to apply the network configuration changes.
+***
+# 
