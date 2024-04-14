@@ -26,7 +26,9 @@
 
 ![docker 4](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/84efff17-822e-41f2-b3e2-a39270dd1174)
 ***
-# Similar to DHCP1, DHCP2, and Util, a user named **Deployer** was created to test SSH login and elevation to root without a password using RSA keys from MGMT2.
+# Creation of **Deployer** User
+
+Similar to DHCP1, DHCP2, and Util, a user named **Deployer** was created to test SSH login and elevation to root without a password using RSA keys from MGMT2.
 
 ```
 useradd deployer
