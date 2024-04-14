@@ -23,3 +23,7 @@
 ![docker 3](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/f47ac6cc-c2aa-457f-9108-4edb5ca0663a)
 
 5. Reboot the system to apply all changes to the hostname.
+
+![docker 4](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/84efff17-822e-41f2-b3e2-a39270dd1174)
+***
+# 
