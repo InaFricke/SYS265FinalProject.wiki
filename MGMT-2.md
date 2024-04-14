@@ -162,6 +162,8 @@ ENTER (5 times)
 Is the information correct? [Y/n]: y
 ```
 
+![deployer mgmt2](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/2c2eb289-17d5-4574-922f-44f24c9b9bac)
+
 ***
 
 # Creation of RSA Keys
