@@ -150,6 +150,20 @@ The successful installation of Ansible can be verified by running the ```ansible
 
 ***
 
+# Creation of **Deployer** User
+
+Similar to DHCP1, DHCP2, Util, and Docker, a user named **Deployer** was created was created to test SSH login and elevation to root without a password using RSA keys from MGMT2. The following command inputs will create a user named **Deployer** as well as configure its password and home directory.
+
+```
+sudo adduser deployer
+New password: "user input"
+Retype new password: "user input"
+ENTER (5 times)
+Is the information correct? [Y/n]: y
+```
+
+***
+
 # Creation of RSA Keys
 
 After installing Ansible, RSA keys were created that would allow users on the other Linux and Ubuntu workstations to be SSH into and elevate without a password.
