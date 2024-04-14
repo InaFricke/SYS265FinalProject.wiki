@@ -49,7 +49,7 @@ _note: Automatic is selected for IPv4, but static settings are in place as a fai
 ***
 ## Creation of **Deployer** User:
 
-Similar to DHCP 1 and 2, a user named **Deployer** was created to test SSH login and elevation to root without a password using RSA keys from MGMT2.
+Similar to DHCP1, DHCP2, and Docker, a user named **Deployer** was created to test SSH login and elevation to root without a password using RSA keys from MGMT2.
 
 ```
 useradd deployer
