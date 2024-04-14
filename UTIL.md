@@ -47,9 +47,9 @@ _note: Automatic is selected for IPv4, but static settings are in place as a fai
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/cabed429-5e22-4cd1-bbca-c1a6f6306a41)
 ***
-## Creation of **Deployer** User:
+## Creation of **deployer** User:
 
-Similar to DHCP1, DHCP2, and Docker, a user named **Deployer** was created to test SSH login and elevation to root without a password using RSA keys from MGMT2.
+Similar to DHCP1, DHCP2, and Docker, a user named **deployer** was created to test SSH login and elevation to root without a password using RSA keys from MGMT2.
 
 ```
 useradd deployer
