@@ -33,9 +33,9 @@ In Server Manager on MGMT1, A and PTR records needed to be defined in the DNS Ma
 ![docker 7](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/7748c23e-a8b9-49b7-be6a-65ada02be4cb)
 ![docker 8](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/dc2191b5-ff72-44e1-b2c9-9bde26873d01)
 ***
-# Creation of **Deployer** User
+# Creation of **deployer** User
 
-Similar to DHCP1, DHCP2, and Util, a user named **Deployer** was created to test SSH login and elevation to root without a password using RSA keys from MGMT2.
+Similar to DHCP1, DHCP2, and Util, a user named **deployer** was created to test SSH login and elevation to root without a password using RSA keys from MGMT2.
 
 ```
 useradd deployer
