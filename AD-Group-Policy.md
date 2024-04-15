@@ -66,3 +66,18 @@ Download a file and place it in a folder
 
 Helpful Source: https://www.serveracademy.com/courses/group-policy-security-with-windows-server/deploying-a-desktop-background-to-your-domain-with-gpo-group-policy-object/
 
+
+
+***
+
+# Wallpaper Test for RVTM
+
+`gpupdate /force`
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/859506a3-9cc9-4c32-85d4-4b2cc5b3f48f)
+
+`gpresult /r` 
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/e1b4db03-9c01-468c-b95f-ff832f82191e)
+
+Check Logging
