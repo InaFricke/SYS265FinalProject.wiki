@@ -190,7 +190,7 @@ By logging into MGMT2 through SSH on MGMT1, it was verified that the **deployer*
 
 # Creation of Ansible Playbook
 
-# Linux/Ubuntu Nodes
+## Linux/Ubuntu Nodes
 
 An Ansible playbook was created while logged into the **deployer** user on MGMT2 to verify connectivity to the Linux and Ubuntu nodes.
 
@@ -207,7 +207,7 @@ An Ansible playbook was created while logged into the **deployer** user on MGMT2
 
 ![mgmt2 playbook 2](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/5bea5627-ac09-420b-8b0f-ab74a948bf4a)
 
-# Windows Nodes
+## Windows Nodes
 
 1. Create a file called **win_inventory.txt** that includes the hostnames of the Windows nodes and these configurations.
 
