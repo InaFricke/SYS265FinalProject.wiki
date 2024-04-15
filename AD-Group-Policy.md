@@ -50,6 +50,10 @@ Download a file and place it in a folder
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/bf3966c0-bc60-4b8b-bca7-4ec7313f117a)
 
+5. I am not sure if this step is necessary but I enabled Active Desktop
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/f5e03ed2-08da-4de0-8494-3e028bf90974)
+
 ## On W1, W2, MGMT1
 
 5. `gpupdate /force`
