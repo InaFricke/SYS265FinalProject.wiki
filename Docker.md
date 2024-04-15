@@ -81,3 +81,7 @@ For me this was 2.26.1, so that's what I used in the command below:
 `sudo chmod +x /usr/local/bin/docker-compose` - Set the proper permissions to allow the docker-compose command to be executable
 
 `docker compose version` - check the version of docker compose
+
+### Docker Compose installed
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/d49a5c43-8bdd-4e85-9feb-f9dcd1a1ea9b)
