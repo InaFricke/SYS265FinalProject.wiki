@@ -1,0 +1,64 @@
+
+- [ ]  Create a Domain Group Policy that applies corporate wallpaper to W1 + W2 + MGMT1
+- [ ] Update RTVM Table
+
+## Wallpaper GPO
+
+Download a file and place it in a folder
+
+1. Rightclick file and select advanced sharing
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/39d8fdf0-b9f3-4851-90a8-9f1ba3060a3a)
+
+2. Check computers
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/c4687114-2eae-4066-8423-07e88b44f45c)
+
+3. Add computers (w1-iea, w2-iea, MGMT1-iea)
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/ce2f5423-c82d-4afe-abe6-685132c41ae9)
+
+4. Under permission check apply and ok
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/0ddef8bb-7fc6-4599-8bb6-c69e1c35d44f)
+
+5. Advanced sharing apply and ok
+
+### On W1 and 2
+
+1. Follow instructions
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/dab4cd3a-2b52-4492-b34c-e82091bc360c)
+
+2. It is there
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/4639ab69-e153-4f58-870f-d2ee3e4df405)
+
+3. Repeat for W1 and W2 and MGMT1
+
+## Group Policy Managment
+
+1. Tools > Group Policy Management
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/e62515b0-1679-4874-bd6f-926e4a01611f)
+
+2. Right click IEA.local > new GPO link here
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/ca69e3dc-55e5-46da-b0fc-bee697cd0e4d)
+
+3. Group Policy Management Editor
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/3d20306c-ac62-4902-b7e1-fc261c2e7c41)
+
+`\\MGMT1-IEA\Wallpaper\Wallpaper2.jpg`
+
+4.  Add computers
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/bf3966c0-bc60-4b8b-bca7-4ec7313f117a)
+
+5. `gpupdate /force`
+
+
+
+Helpful Source: https://www.serveracademy.com/courses/group-policy-security-with-windows-server/deploying-a-desktop-background-to-your-domain-with-gpo-group-policy-object/
+
