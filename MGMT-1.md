@@ -22,3 +22,11 @@ From there, do the following:
 
  - `Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`
  - `New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`
+
+## Domain Computers
+
+As of 4/15/2024, this is the list of computers in our domain, iea.local
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/bdb7a9a4-4e26-4f74-bdaa-f70aec66c37d)
+
+The domain controllers are controlling the domain and are not needed in this image, and the systems mgmt2 and util are linux systems
