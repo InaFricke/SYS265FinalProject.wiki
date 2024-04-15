@@ -48,3 +48,6 @@ Is the information correct? [Y/n]: y
 A file named **passwordless_elevate** was also created in the **/etc/sudoers.d** directory to enable elevation to root without a password.
 
 ![docker 5](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/17dd76a6-e058-4325-aa69-fc3dcf1b7eab)
+
+*Also added later on were local users for the group*
+
