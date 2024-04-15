@@ -58,6 +58,11 @@ Download a file and place it in a folder
 
 5. `gpupdate /force`
 
+6. `gpresult /r` 
+
+6. Logout and in again
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/fa2f273f-1d4d-4aeb-9ba3-e5eb61eba649)
 
 
 Helpful Source: https://www.serveracademy.com/courses/group-policy-security-with-windows-server/deploying-a-desktop-background-to-your-domain-with-gpo-group-policy-object/
