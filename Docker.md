@@ -51,3 +51,33 @@ A file named **passwordless_elevate** was also created in the **/etc/sudoers.d**
 
 *Also added later on were local users for the group*
 
+# Adding Docker
+
+In short, here is what I did:
+
+`sudo apt update` - get the updated list of packages
+
+`sudo apt install apt-transport-https ca-certificates curl software-properties-common` - Install a few pre-requisites
+
+`curl -fsSL https://download.docker.com/linux/ubuntu/gpg | sudo apt-key add -` - Install the GPG key for the official docker repository
+
+`sudo add-apt-repository "deb [arch=amd64] https://download.docker.com/linux/ubuntu focal stable"` - add the docker repository as a place the box can look for things
+
+Double check that you are about to install from the Docker repo instead of the default Ubuntu one: `apt-cache policy docker-ce`
+
+INSTALL DOCKER!!!
+
+ - `sudo apt install docker-ce`
+You can check the status of docker with: `sudo systemctl status docker`
+
+### Docker Compose
+
+Start by confirming the latest version of docker compose on this website: https://github.com/docker/compose/releases
+
+For me this was 2.26.1, so that's what I used in the command below:
+
+`sudo curl -L "https://github.com/docker/compose/releases/download/2.24.5/docker-compose-$(uname -s)-$(uname -m)" -o /usr/local/bin/docker-compose`
+
+`sudo chmod +x /usr/local/bin/docker-compose` - Set the proper permissions to allow the docker-compose command to be executable
+
+`docker compose version` - check the version of docker compose
