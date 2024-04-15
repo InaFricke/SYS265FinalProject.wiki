@@ -190,17 +190,29 @@ By logging into MGMT2 through SSH on MGMT1, it was verified that the **deployer*
 
 # Creation of Ansible Playbook
 
+# Linux/Ubuntu Nodes
+
 An Ansible playbook was created while logged into the **deployer** user on MGMT2 to verify connectivity to the Linux and Ubuntu nodes.
 
 1. Create a directory called **ansible/roles**.
 2. Navigate to the new directory.
-3. Create a file called **inventory.txt** that includes the hostnames of the nodes and potentially groups them.
+3. Create a file called **inventory.txt** that includes the hostnames of the Linux/Ubuntu nodes and potentially groups them.
 
 ![mgmt2 playbook 1](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/08e56af7-2836-45d3-a2f7-02bb9ee25f3d)
 
 4. Run a command on the playbook to test connectivity, such as:
-* * ```ansible all -m ping -i inventory.txt```
-* * ```ansible all -a id -i inventory.txt```
-* * ```ansible all -a "systemctl status firewalld" -i inventory.txt```
+* * `ansible all -m ping -i inventory.txt`
+* * `ansible all -a id -i inventory.txt`
+* * `ansible all -a "systemctl status firewalld" -i inventory.txt`
 
 ![mgmt2 playbook 2](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/5bea5627-ac09-420b-8b0f-ab74a948bf4a)
+
+# Windows Nodes
+
+1. Create a file called **win_inventory.txt** that includes the hostnames of the Windows nodes and these configurations.
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/b74f71df-d40c-44b3-8cf8-daf3315b1294)
+
+2. Run this command on the playbook to test connectivity: `ansible windows -i win_inventory.txt -m win_ping -u apasek-adm3@iea.local --ask-pass`
+
+![windows ping](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/46dbea2f-38f0-4c33-84b8-e869970f7940)
