@@ -111,19 +111,13 @@ Check Logging
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/e8039293-77d4-48a2-95e9-52afcfdcfdf7)
 
-7.  Remote Desktop Session Hosts > Security > Require user authentication for remote connections by using NAT ?
-
-8. In the same editor find Windows Settings > Security settings > Windows Defender Firewall with Advanced Security > Inbound rules > Create a new rule > predefined
+7. In the same editor find Windows Settings > Security settings > Windows Defender Firewall with Advanced Security > Inbound rules > Create a new rule > predefined
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/7efa2bf3-8c28-44d1-acff-f69774afe191)
 
-9. Select all rules
+8. Select all rules > Allow the connection > Finish
 
-10. Allow the connection
-
-11 Finish
-
-12. In GPM right click RD and link an existing GPO > Select Enable Remote
+9. In GPM right-click RD and link an existing GPO > Select Enable Remote
 
 ***
 
@@ -135,7 +129,7 @@ On W1 and W2
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/d6292fe1-6441-4d5a-a53e-f387d4070db9)
 
-3. Open remote desktop enter either W1 or W2 depending and provide your password
+3. Open the remote desktop enter either W1 or W2 depending and provide your password
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/dc1891fc-d567-4e09-babf-614efc1a9157)
 
