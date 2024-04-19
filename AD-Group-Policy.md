@@ -1,7 +1,7 @@
 
 - [ ] Update RTVM Table
 
-## Wallpaper GPO
+# Wallpaper GPO
 
 Download a file and place it in a folder
 
@@ -67,7 +67,6 @@ Download a file and place it in a folder
 Helpful Source: https://www.serveracademy.com/courses/group-policy-security-with-windows-server/deploying-a-desktop-background-to-your-domain-with-gpo-group-policy-object/
 
 
-
 ***
 
 # Wallpaper Test for RVTM
@@ -81,3 +80,69 @@ Helpful Source: https://www.serveracademy.com/courses/group-policy-security-with
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/e1b4db03-9c01-468c-b95f-ff832f82191e)
 
 Check Logging
+
+***
+
+# Remote Desktop Group Policy
+
+### Starting place
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/725346ff-767e-40bc-bfb5-6142b2366072)
+
+***
+
+1. tools > Open Active directory Users and Computers > create new OU named RD (for remote desktop) > Place W1 and W2 in the OU
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/151253d4-0437-457c-99b2-78cbb0d28755)
+
+2. tools > open group policy management > expand forest > expand domains > expand iea.local > right click on Group Policy Object > new
+
+3. Named Enable remote
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/ef6c3bc2-001a-4e63-a740-e700890d28eb)
+
+4. Right-click Enable Remote > Edit > Policies > Administrative templates > Windows Components > Remote Desktop Services > Remote Desktop Session Hosts > Connections 
+
+5. Connections settings > Allow users to connect remotely using Remote Desktop Services
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/e91a8df4-92b6-449e-afba-77f6924b66bd)
+
+6. Right click > Edit > check enabled > apply > Ok
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/e8039293-77d4-48a2-95e9-52afcfdcfdf7)
+
+7.  Remote Desktop Session Hosts > Security > Require user authentication for remote connections by using NAT ?
+
+8. In the same editor find Windows Settings > Security settings > Windows Defender Firewall with Advanced Security > Inbound rules > Create a new rule > predefined
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/7efa2bf3-8c28-44d1-acff-f69774afe191)
+
+9. Select all rules
+
+10. Allow the connection
+
+11 Finish
+
+12. In GPM right click RD and link an existing GPO > Select Enable Remote
+
+***
+
+On W1 and W2
+
+1. gpupdate /force
+
+2. check that firewall rules were successfully applied
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/d6292fe1-6441-4d5a-a53e-f387d4070db9)
+
+3. Open remote desktop enter either W1 or W2 depending and provide your password
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/dc1891fc-d567-4e09-babf-614efc1a9157)
+
+
+ 
+
+
+
+
+
