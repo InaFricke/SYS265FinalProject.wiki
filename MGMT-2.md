@@ -223,6 +223,8 @@ An Ansible playbook was created while logged into the **deployer** user on MGMT2
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/b74f71df-d40c-44b3-8cf8-daf3315b1294)
 
-2. Run this command on the playbook to test connectivity: `ansible windows -i win_inventory.txt -m win_ping -u apasek-adm3@iea.local --ask-pass`
+2. Run this command on the playbook to test connectivity:
+
+`ansible windows -i win_inventory.txt -m win_ping -u apasek-adm3@iea.local --ask-pass`
 
 ![windows ping](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/46dbea2f-38f0-4c33-84b8-e869970f7940)
