@@ -142,7 +142,9 @@ https://www.youtube.com/watch?v=-4tFpUiEONo
 
 # Ansible Installation
 
-To install Ansible, the following command needed to be performed as a local administrator: ```sudo apt install ansible sshpass python3-paramiko```
+To install Ansible, the following command needed to be performed as a local administrator:
+
+```sudo apt install ansible sshpass python3-paramiko```
 
 The successful installation of Ansible can be verified by running the ```ansible --version``` command.
 
@@ -171,12 +173,20 @@ Is the information correct? [Y/n]: y
 After installing Ansible, while logged into the **deployer** user, RSA keys were created that would allow users on the other Linux and Ubuntu workstations to be SSH into and elevate without a password.
 
 1. The key pair was generated with a passphrase.
-* * ```ssh-keygen -t ed25519 -C mgmt2-iea```
+
+```ssh-keygen -t ed25519 -C mgmt2-iea```
+
 2. The private key was added to the SSH agent.
-* * ```eval $(ssh-agent)```
-* * ```ssh-add ~/.ssh/id_ed25519```
+
+```
+eval $(ssh-agent)
+ssh-add ~/.ssh/id_ed25519
+```
+
 3. The lifetime of the key was set to 14400 seconds.
-* * ```ssh-add -t 14400```
+
+```ssh-add -t 14400```
+
 4. The public key was copied to the Linux and Ubuntu workstations.
 
 ![ssh copy mgmt2](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/282760c5-81c5-4b98-b58b-b900c17f8faf)
@@ -201,9 +211,9 @@ An Ansible playbook was created while logged into the **deployer** user on MGMT2
 ![mgmt2 playbook 1](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/08e56af7-2836-45d3-a2f7-02bb9ee25f3d)
 
 4. Run a command on the playbook to test connectivity, such as:
-* * `ansible all -m ping -i inventory.txt`
-* * `ansible all -a id -i inventory.txt`
-* * `ansible all -a "systemctl status firewalld" -i inventory.txt`
+* `ansible all -m ping -i inventory.txt`
+* `ansible all -a id -i inventory.txt`
+* `ansible all -a "systemctl status firewalld" -i inventory.txt`
 
 ![mgmt2 playbook 2](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/5bea5627-ac09-420b-8b0f-ab74a948bf4a)
 
