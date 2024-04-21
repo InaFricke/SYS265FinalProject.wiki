@@ -85,3 +85,22 @@ For me this was 2.26.1, so that's what I used in the command below:
 ### Docker Compose installed
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/d49a5c43-8bdd-4e85-9feb-f9dcd1a1ea9b)
+
+# Deploying Plex
+
+First I had to install git on docker so I could pull the yaml file I wanted to use from github
+
+`sudo apt install git`
+
+Then I decided to use awesome-compose's documentation for installing plex, because I have used it before in testing other things. To do this I needed to clone their repo:
+ - `git clone https://github.com/docker/awesome-compose` - I cloned the whole repo because they have many useful docker applications that we might want to use in the future
+
+Now you can see awesome-compose right here:
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/61095a2a-8918-44e5-b790-4af5b22550d9)
+
+I then navigated to /awesome-compose/plex and altered the value in the .env file. This determines where you put media for the plex server.
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/276c8453-c1b1-4ef8-8436-ee5b158dbd06)
+
+Now it was time to deploy plex. In the plex directory (/awesome-compose/plex) I ran the command `sudo docker compose up` to start the installation and running of the plex server.
