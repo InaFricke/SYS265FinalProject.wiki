@@ -108,3 +108,5 @@ Now it was time to deploy plex. In the plex directory (/awesome-compose/plex) I 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/00017cfb-cf37-4b8b-95b5-a9b328784b24)
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/63244cb1-8863-4f7b-8d43-452e5730d3e0)
+
+In order to access the plex web interface used mgmt1 to navigate to http://docker-iea:32400/web
