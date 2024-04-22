@@ -239,4 +239,5 @@ An Ansible playbook was created while logged into the **deployer** user on MGMT2
 
 ### Ansible installing tree with apt
 
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/6f1b3b75-9d0c-4290-9c0a-581eb3604100)
 
