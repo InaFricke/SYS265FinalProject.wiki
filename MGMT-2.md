@@ -237,15 +237,19 @@ Using Ansible, some features were installed using the `yum` and `apt-get` comman
 
 ### Installing Tree
 
-A .yml file titled **centos_software.yml** was created in the **/roles** directory to install the **tree** package on the Centos VMs including dhcp1, dhcp2, and util1.
+A .yml file named **centos_software.yml** was created in the **/roles** directory to install the **tree** package using the **yum** command on the Centos VMs including dhcp1, dhcp2, and util1.
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/96f6a472-3310-4366-8f12-b7991bc2203c)
 
-Then the playbook was ran to perform the installation.
+Then the playbook was ran on the **inventory.txt** file with the Centos hosts to perform the installation.
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/a749198c-fd40-4353-ba69-6398111e64d4)
 
-### Ansible installing tree with apt
+For the docker VM, a .yml file named **ubuntu_software.yml** was created in the **/roles** directory to install the **tree** package using the **apt-get** command.
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/622b4c57-092b-4d00-9839-d84a4b6da8a3)
+
+Then the playbook was ran on the **inventory_2.txt** file with the Ubuntu hosts to perform the installation.
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/6f1b3b75-9d0c-4290-9c0a-581eb3604100)
 
