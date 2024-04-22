@@ -29,9 +29,9 @@ Set Powershell to be the Default Shell for SSH
 
 ## File and Storage Management
 
-Install the file and storage services on the required boxes. On dfs 1 and 2:
+Install the file and storage services on the required boxes. On dfs 1:
 
-![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/286958e4-8756-4850-93d8-ec1188e40920)
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/0450c2c9-5bfe-4b38-9136-9cc21aef7a20)
 
 Install this on mgmt1:
 
