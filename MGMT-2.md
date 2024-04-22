@@ -253,9 +253,17 @@ Then the playbook was ran on the **inventory_2.txt** file with the Ubuntu hosts 
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/6f1b3b75-9d0c-4290-9c0a-581eb3604100)
 
-***
+### Adding a Linux User
 
-### Ansible adding Linux user bob
+Next, a new text file called **linux_inventory.txt** was created in the **/ansible** directory to include all of the Linux hosts (Centos and Ubuntu).
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/8197fd1b-bccb-4d72-b1e6-813b441be8a1)
+
+In addition, a new .yml file called **linux_software.yml** was created in the **/roles** directory to add a new user to the Linux VMs and set a preconfigured password.
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/fa1e485f-a904-4c47-8edb-a3cd54d51712)
+
+Then the playbook was ran on the **linux_inventory.txt** file with the Linux hosts to complete the process.
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/ddde1d61-a6f4-45ed-80ac-d21c474a950c)
 
