@@ -267,9 +267,11 @@ Then the playbook was ran on the **linux_inventory.txt** file with the Linux hos
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/ddde1d61-a6f4-45ed-80ac-d21c474a950c)
 
-## Windows Domain User
+### Adding a Windows Domain User
 
-To make a new domain user for windows we first had to install the module microsoft.ad on mgmt2
+The last process was to create a playbook that would add a new Windows Domain user to dc1 and dc2.
+
+In order to do this, we first had to install the module **microsoft.ad** from the Ansible Galaxy Collection.
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/f605fe14-2bb8-456b-8397-9e4a4c017f01)
 
