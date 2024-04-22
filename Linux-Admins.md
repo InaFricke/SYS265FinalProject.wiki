@@ -10,4 +10,8 @@
 
 [UTIL-IEA Domain Join Instructions](https://github.com/InaFricke/SYS265FinalProject/wiki/UTIL#joining-the-domain)
 
-3. 
+3. On UTIL navigate to /etc/sudoers then run `sudo visudo`
+
+enter the line below
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/58d5b124-7127-49a3-87e7-e81039e3b493)
