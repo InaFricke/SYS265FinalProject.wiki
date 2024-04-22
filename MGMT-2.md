@@ -241,3 +241,8 @@ An Ansible playbook was created while logged into the **deployer** user on MGMT2
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/6f1b3b75-9d0c-4290-9c0a-581eb3604100)
 
+***
+
+### Ansible adding Linux user bob
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/ddde1d61-a6f4-45ed-80ac-d21c474a950c)
