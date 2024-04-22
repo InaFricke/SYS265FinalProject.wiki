@@ -136,9 +136,11 @@ On W1 and W2
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/99bd698e-8510-4d73-97e6-28c101ebce05)
 
 
+Even more proof
 
- 
+Can remote desktop from workstation 1 to workstation 2
 
+<img width="880" alt="Screenshot 2024-04-22 at 9 16 23 AM" src="https://github.com/InaFricke/SYS265FinalProject/assets/122904467/56a4f206-53a5-4eff-b466-5b499908cc7a">
 
 
 
