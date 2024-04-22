@@ -252,3 +252,7 @@ An Ansible playbook was created while logged into the **deployer** user on MGMT2
 To make a new domain user for windows we first had to install the module microsoft.ad on mgmt2
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/f605fe14-2bb8-456b-8397-9e4a4c017f01)
+
+Ran the playbook
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/39ecdb23-c3ed-4974-ad88-6b950117f6ea)
