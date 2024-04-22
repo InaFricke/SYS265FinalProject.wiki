@@ -136,7 +136,7 @@ On W1 and W2
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/99bd698e-8510-4d73-97e6-28c101ebce05)
 
 
-Even more proof
+### Even more proof
 
 Can remote desktop from workstation 1 to workstation 2
 
