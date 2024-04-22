@@ -287,7 +287,6 @@ Finally, we ran the playbook on the **win_inventory.txt** file to complete the p
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/39ecdb23-c3ed-4974-ad88-6b950117f6ea)
 
-User is a directory user
+By looking up the Active Directory records on mgmt1, it can be seen that the user has been added successfully.
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/73e2fdd3-4cf9-42be-9d22-c2b3454eeb53)
-
