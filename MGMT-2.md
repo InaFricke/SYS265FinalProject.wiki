@@ -275,7 +275,15 @@ In order to do this, we first had to install the module **microsoft.ad** from th
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/f605fe14-2bb8-456b-8397-9e4a4c017f01)
 
-Ran the playbook
+Next we created a text file called **win_inventory.txt** in the **/ansible** directory that included the domain controller hosts as well as home directory configurations.
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/0d43f5aa-c89c-498d-90a4-88d75e7162cb)
+
+Then we created a .yml file called **win_software.yml** in the **/roles** directory to perform the task for adding the user.
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/45ee70e0-e39d-49bd-ba9a-03199ba314cd)
+
+Finally, we ran the playbook on the **win_inventory.txt** file to complete the process.
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/39ecdb23-c3ed-4974-ad88-6b950117f6ea)
 
