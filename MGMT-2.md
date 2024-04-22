@@ -246,3 +246,7 @@ An Ansible playbook was created while logged into the **deployer** user on MGMT2
 ### Ansible adding Linux user bob
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/ddde1d61-a6f4-45ed-80ac-d21c474a950c)
+
+## Windows Domain User
+
+To make a new domain user for windows we first had to install the module microsoft.ad on mgmt2
