@@ -1,6 +1,3 @@
-
-- [ ] Update RTVM Table
-
 # Wallpaper GPO
 
 Download a file and place it in a folder
