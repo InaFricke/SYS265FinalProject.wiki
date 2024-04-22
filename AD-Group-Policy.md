@@ -142,6 +142,11 @@ Can remote desktop from workstation 1 to workstation 2
 
 <img width="880" alt="Screenshot 2024-04-22 at 9 16 23 AM" src="https://github.com/InaFricke/SYS265FinalProject/assets/122904467/56a4f206-53a5-4eff-b466-5b499908cc7a">
 
+#### GPO Settings for Enable remote
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/ee59332c-ebf6-4119-8beb-745faaaebb63)
+
+
 
 
 
