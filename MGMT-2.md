@@ -235,7 +235,7 @@ An Ansible playbook was created while logged into the **deployer** user on MGMT2
 
 Using Ansible, some features were installed using the `yum` and `apt-get` commands for the Centos and Ubuntu boxes respectively.
 
-### Installing Tree
+### Installing Tree using Yum
 
 A .yml file named **centos_software.yml** was created in the **/roles** directory to install the **tree** package using the **yum** command on the Centos VMs including dhcp1, dhcp2, and util1.
 
@@ -244,6 +244,8 @@ A .yml file named **centos_software.yml** was created in the **/roles** director
 Then the playbook was ran on the **inventory.txt** file with the Centos hosts to perform the installation.
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/a749198c-fd40-4353-ba69-6398111e64d4)
+
+### Installing Tree using Apt-Get
 
 For the docker VM, a .yml file named **ubuntu_software.yml** was created in the **/roles** directory to install the **tree** package using the **apt-get** command.
 
