@@ -26,3 +26,11 @@ Set Powershell to be the Default Shell for SSH
 
  - `Set-ItemProperty "HKLM:\Software\Microsoft\Powershell\1\ShellIds" -Name ConsolePrompting -Value $true`
  - `New-ItemProperty -Path HKLM:\SOFTWARE\OpenSSH -Name DefaultShell -Value "C:\Windows\System32\WindowsPowerShell\v1.0\powershell.exe" -PropertyType String -Force`
+
+## File and Storage Management
+
+Install the file and storage services on the required boxes. On dfs 1 and 2:
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/286958e4-8756-4850-93d8-ec1188e40920)
+
+
