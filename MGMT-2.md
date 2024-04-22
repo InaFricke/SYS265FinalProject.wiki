@@ -235,7 +235,9 @@ An Ansible playbook was created while logged into the **deployer** user on MGMT2
 
 Using Ansible, some features were installed using the `yum` and `apt-get` commands for the Centos and Ubuntu boxes respectively.
 
-### Ansible installing tree with yum
+### Installing Tree
+
+
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/a749198c-fd40-4353-ba69-6398111e64d4)
 
