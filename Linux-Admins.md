@@ -35,9 +35,8 @@ enter the line below, then save and close. The syntax is important. It does not 
 
 
 ***
-non-priv-user73
 
-Test on User Bob
+### Test on User Bob
 
 1. Added Bob to the group, 
 
