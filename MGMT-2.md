@@ -231,4 +231,12 @@ An Ansible playbook was created while logged into the **deployer** user on MGMT2
 
 ***
 
+## Ansible Installing Things
+
+### Ansible installing tree with yum
+
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/a749198c-fd40-4353-ba69-6398111e64d4)
+
+### Ansible installing tree with apt
+
+
