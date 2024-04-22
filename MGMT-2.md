@@ -228,3 +228,7 @@ An Ansible playbook was created while logged into the **deployer** user on MGMT2
 `ansible windows -i win_inventory.txt -m win_ping -u apasek-adm3@iea.local --ask-pass`
 
 ![windows ping](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/46dbea2f-38f0-4c33-84b8-e869970f7940)
+
+***
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/a749198c-fd40-4353-ba69-6398111e64d4)
