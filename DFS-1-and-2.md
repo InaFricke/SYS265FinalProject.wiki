@@ -33,4 +33,6 @@ Install the file and storage services on the required boxes. On dfs 1 and 2:
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/286958e4-8756-4850-93d8-ec1188e40920)
 
+Install this on mgmt1:
 
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/996d0318-d019-4ab0-9be6-e1abc71bf549)
