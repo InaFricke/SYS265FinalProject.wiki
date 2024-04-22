@@ -88,3 +88,10 @@ Workstation 2
 MGMT1
 
 ![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/fe5a31ff-1040-40fa-9d9c-a0b33525b318)
+
+
+## Remote Desktop
+
+Can remote desktop from workstation 1 to workstation 2
+
+<img width="880" alt="Screenshot 2024-04-22 at 9 16 23 AM" src="https://github.com/InaFricke/SYS265FinalProject/assets/122904467/56a4f206-53a5-4eff-b466-5b499908cc7a">
