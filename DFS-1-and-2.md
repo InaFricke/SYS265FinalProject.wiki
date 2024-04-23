@@ -48,3 +48,6 @@ Once everything is installed, under the File and Storage Services tab in MGMT, o
 ![Screenshot 2024-04-23 at 4 39 30 PM](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/aa38b2c0-1c31-44bb-ac16-a28b7ce9c508)
 
 It will then ask you to create a replication space, I said yes and set DFS1 as the primary and DFS2 and MGMT1 as the replicators
+
+### User Profile GPO
+
