@@ -29,16 +29,3 @@ Set Powershell to be the Default Shell for SSH
 
 ## File and Storage Management
 
-Install the file and storage services on the required boxes. On dfs 1, install the iSCSI target server role:
-
-![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/0450c2c9-5bfe-4b38-9136-9cc21aef7a20)
-
-Install this on mgmt1 and dfs2:
-
-![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/996d0318-d019-4ab0-9be6-e1abc71bf549)
-
-Then I went to the File and Storage Services in Server Manager and went to create a new iSCI Virtual Disk. I called it Idea
-
-![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/1af7f8c2-afe3-4d0d-92f6-a2b4157c521e)
-
-While in the setup wizard, I made the target server dfs1, and I made mgmt1 and dfs 2 access servers, so they can access and manage the virtual disk
