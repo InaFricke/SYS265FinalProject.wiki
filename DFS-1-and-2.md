@@ -29,3 +29,22 @@ Set Powershell to be the Default Shell for SSH
 
 ## File and Storage Management
 
+First, install DFS management tools under Remote Server Admin tools
+
+![Screenshot 2024-04-23 at 4 33 10 PM](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/b62661bf-2b81-4586-8688-79dc6efc0517)
+
+Plus DFS Replication (there is probably more stuff than needs to be installed here, I didn't know which computer needed what)
+
+![Screenshot 2024-04-23 at 4 34 06 PM](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/7aa01417-795c-4019-961a-3f17b0ec4d73)
+
+On DFS1 and DFS2, install the File and Storage Services and the DFS Replication roles. Also on DFS1 add the DFS Namespace role
+
+![Screenshot 2024-04-23 at 4 36 49 PM](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/03957e8b-a444-4b03-b8bf-d002005e72e6)
+
+### Namespace
+
+Once everything is installed, under the File and Storage Services tab in MGMT, open the DFS Manager on DFS1 and create a new namespace. Then, add target folders on each of the replicated devices. This is what it looked like for me:
+
+![Screenshot 2024-04-23 at 4 39 30 PM](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/aa38b2c0-1c31-44bb-ac16-a28b7ce9c508)
+
+It will then ask you to create a replication space, I said yes and set DFS1 as the primary and DFS2 and MGMT1 as the replicators
