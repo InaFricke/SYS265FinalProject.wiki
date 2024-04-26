@@ -51,6 +51,11 @@ It will then ask you to create a replication space, I said yes and set DFS1 as t
 
 ### User Profile GPO
 
+Create a new GPO
+ - Edit > Computer Configuration > Policies > Administrative Templates > System > User Profiles > `Set Roaming Path for all users logging onto this computer > Edit Policy > Enable it and set the destination to
+
+# OLD
+
 ##### Create group
 
 1. create a new group in active directories users and computers named `DFS Share` > added Alice, Bob and ifricke-adm
