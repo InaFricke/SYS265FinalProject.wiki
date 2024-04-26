@@ -51,3 +51,34 @@ It will then ask you to create a replication space, I said yes and set DFS1 as t
 
 ### User Profile GPO
 
+##### Create group
+
+1. create a new group in active directories users and computers named `DFS Share` > added Alice, Bob and ifricke-adm
+
+##### GPO
+
+1. create a new GPO titled `DFS test` under group policy objects
+
+2. Administrative templates > Shared Folders > enable `Allow DFS roots to be published`
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/21befca3-f646-41c6-bbd9-aa8341d52e49)
+
+3. User configuration > Policies > Windows Settings > Folder Redirection > Desktop
+
+4. Desktop properties > add the new group and target folder location
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/5bf7f95a-b563-4860-87f0-5d2467211d53)
+
+5. 
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/246c14ce-c3a9-489a-a063-cbc284c75749)
+
+6. Add the group to the polociy
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/112408740/13a8a716-7cdd-439e-a74e-71d2b5879b03)
+
+6. gpupdate /force
+
+7. gpresult /r
+
+
+
