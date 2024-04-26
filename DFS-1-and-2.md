@@ -51,8 +51,27 @@ It will then ask you to create a replication space, I said yes and set DFS1 as t
 
 ### User Profile GPO
 
-Create a new GPO
- - Edit > Computer Configuration > Policies > Administrative Templates > System > User Profiles > `Set Roaming Path for all users logging onto this computer > Edit Policy > Enable it and set the destination to
+Create a new Security group, using Active Directory Administrative Center
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/d0be819a-6ff3-4792-bd79-357ccc740a9f)
+
+Under the "Members" tab add the two workstations, 1 and 2
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/60604774-1d1e-4bb8-88cf-ef4ff2b1bed4)
+
+In Group Policy Management, create a new GPO. I called ours userprofiles. Under Security Filtering, delete authenticated users and add the security group that you made above.
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/2ab4e967-b8ee-4406-a245-25fae82d0065)
+
+Then add Authenticated Users under the Delegation tab
+
+Now to deploy the roaming user profiles to the specific computers
+
+In the GPO already created, go to Computer Configuration > Policies > Administrative Templates > System > User Profiles > Set Roaming profiles path for all users logging onto this computer. In there add the path to the share, \\iea.local\userprofiles\userprofiles\%username%
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/122904467/c37309e2-1ba6-4aef-9a2a-1c5c3d54950a)
+
+
 
 # OLD
 
