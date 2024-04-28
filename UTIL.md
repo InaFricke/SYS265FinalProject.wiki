@@ -59,3 +59,13 @@ passwd deployer
 A file named **passwordless_elevate** was also created in the **/etc/sudoers.d** directory to enable elevation to root without a password.
 
 ![util sudoers](https://github.com/InaFricke/SYS265FinalProject/assets/112411033/090026c8-bcb0-4c6d-a3fa-a312e368e759)
+
+#MongoDB 
+
+A Mongo database was deployed to Util from mgmt2. The playbook installs MongoDB packages, starts the MongoDB service, creates a database, and creates a database user with elevated privileges. Here is the playbook used: 
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/eb41f44a-8601-4983-afab-f389e61927b0)
+
+![image](https://github.com/InaFricke/SYS265FinalProject/assets/113868461/6c9522fe-8629-4c3a-b9b0-a18c00b53912)
+
+
